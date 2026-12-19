@@ -42,13 +42,13 @@
 ## GitHub Overview
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rakshith-Reddy-G&theme=default" alt="Profile summary card" width="98%" />
+  <img src="./assets/github-summary-card.svg" alt="GitHub profile summary card" width="98%" />
 </div>
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rakshith-Reddy-G&theme=default" alt="Repos per language (top 5)" height="190" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rakshith-Reddy-G&theme=default" alt="Most commit language" height="190" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rakshith-Reddy-G&theme=default&bg_color=f5eedb&border_color=e6dcc0&title_color=2f6fde&text_color=24292f&animation=load" alt="Top languages by repo" height="190" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rakshith-Reddy-G&theme=default&bg_color=f5eedb&border_color=e6dcc0&title_color=2f6fde&text_color=24292f&animation=load" alt="Top languages by commit" height="190" />
 
 </div>
 
