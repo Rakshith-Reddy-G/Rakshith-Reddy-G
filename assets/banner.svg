@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Rakshith Reddy Gaddam - Cloud and DevOps Engineer, Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
+
+  <!-- Decorative geometric shards on the right -->
+  <g opacity="0.85">
+    <polygon points="1040,0 1100,0 1010,130 950,130" fill="#2dd4bf" opacity="0.18"/>
+    <polygon points="1100,0 1160,0 1070,130 1010,130" fill="#38bdf8" opacity="0.22"/>
+    <polygon points="1160,0 1220,0 1130,130 1070,130" fill="#2dd4bf" opacity="0.30"/>
+    <polygon points="1220,0 1280,0 1190,130 1130,130" fill="#38bdf8" opacity="0.16"/>
+    <polygon points="1130,160 1190,160 1190,320 1130,320" fill="#2dd4bf" opacity="0.10"/>
+    <polygon points="1190,160 1250,160 1250,320 1190,320" fill="#38bdf8" opacity="0.16"/>
+    <polygon points="1250,160 1280,160 1280,320 1250,320" fill="#2dd4bf" opacity="0.24"/>
+  </g>
+
+  <!-- Contribution-style block accents -->
+  <g>
+    <rect x="960" y="196" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.25"/>
+    <rect x="988" y="196" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.45"/>
+    <rect x="1016" y="196" width="22" height="22" rx="4" fill="#38bdf8" opacity="0.35"/>
+    <rect x="1044" y="196" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.65"/>
+    <rect x="988" y="224" width="22" height="22" rx="4" fill="#38bdf8" opacity="0.25"/>
+    <rect x="1016" y="224" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.55"/>
+    <rect x="1044" y="224" width="22" height="22" rx="4" fill="#38bdf8" opacity="0.45"/>
+    <rect x="1072" y="224" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.30"/>
+    <rect x="1016" y="252" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.25"/>
+    <rect x="1044" y="252" width="22" height="22" rx="4" fill="#38bdf8" opacity="0.35"/>
+    <rect x="1072" y="252" width="22" height="22" rx="4" fill="#2dd4bf" opacity="0.55"/>
+  </g>
+
+  <!-- Text block -->
+  <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <rect x="56" y="52" width="44" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="56" y="88" fill="#2dd4bf" font-size="15" font-weight="700" letter-spacing="3">CLOUD &amp; DEVOPS ENGINEER · FULL-STACK DEVELOPER</text>
+    <text x="56" y="152" fill="#f0f6fc" font-size="52" font-weight="800" letter-spacing="-1">Rakshith Reddy Gaddam</text>
+    <text x="56" y="196" fill="#8b949e" font-size="21" font-weight="400">Building reliable cloud &amp; DevOps systems — Docker, AWS, n8n automation and full-stack software.</text>
+    <text x="56" y="232" fill="#6e7681" font-size="16" font-weight="400">Hyderabad, India  ·  portfolio.gaddamrakshithreddy.runs-on.dev</text>
+  </g>
+
+  <!-- Tech pills -->
+  <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="600">
+    <g transform="translate(56, 262)">
+      <rect x="0" y="0" width="86" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#f8991c"/>
+      <text x="30" y="22" fill="#e6edf3">AWS</text>
+    </g>
+    <g transform="translate(152, 262)">
+      <rect x="0" y="0" width="96" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#2496ed"/>
+      <text x="30" y="22" fill="#e6edf3">Docker</text>
+    </g>
+    <g transform="translate(258, 262)">
+      <rect x="0" y="0" width="90" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#fcc624"/>
+      <text x="30" y="22" fill="#e6edf3">Linux</text>
+    </g>
+    <g transform="translate(358, 262)">
+      <rect x="0" y="0" width="100" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#3776ab"/>
+      <text x="30" y="22" fill="#e6edf3">Python</text>
+    </g>
+    <g transform="translate(468, 262)">
+      <rect x="0" y="0" width="94" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#61dafb"/>
+      <text x="30" y="22" fill="#e6edf3">React</text>
+    </g>
+    <g transform="translate(572, 262)">
+      <rect x="0" y="0" width="108" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#68a063"/>
+      <text x="30" y="22" fill="#e6edf3">Node.js</text>
+    </g>
+    <g transform="translate(690, 262)">
+      <rect x="0" y="0" width="98" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#00758f"/>
+      <text x="30" y="22" fill="#e6edf3">MySQL</text>
+    </g>
+    <g transform="translate(798, 262)">
+      <rect x="0" y="0" width="76" height="34" rx="17" fill="#161b22" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="4" fill="#ea4b71"/>
+      <text x="30" y="22" fill="#e6edf3">n8n</text>
+    </g>
+  </g>
+</svg>
